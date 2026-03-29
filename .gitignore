@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Minethon Build Workspace (Sehr wichtig!)
+minethon_build_workspace/
+build_error.log
+test_output.txt
+
+# Artefakte
+*.jar
+
+# IDEs
+.vscode/
+.idea/

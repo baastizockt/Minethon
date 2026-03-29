@@ -1,0 +1,14 @@
+when player joins:
+    say "Willkommen im Chaos-Modus!"
+    give apple 10
+    give iron_ingot 5
+
+when block breaks stone:
+    give gold_ingot 1
+    spawn creeper
+    say "Vorsicht, explosiv!"
+
+when player dies:
+    spawn zombie
+    spawn skeleton
+    say "Deine Ueberreste verteidigen nun diesen Ort!"

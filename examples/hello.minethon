@@ -1,0 +1,6 @@
+# Minethon v0.1 — Beispielskript
+# Dieses Skript wird vom Transpiler in Java-Code übersetzt.
+
+when player joins:
+    say "Willkommen!"
+    give diamond 3
